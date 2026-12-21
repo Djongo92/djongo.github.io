@@ -12,12 +12,12 @@
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
-    "@expo-google-fonts/inter": "^0.4.0",
+    "@expo-google-fonts/inter": "^0.4.3",
     "@expo/cli": "57.0.22",
     "@expo/ngrok": "^4.1.0",
     "@expo/vector-icons": "^15.0.3",
     "@react-native-async-storage/async-storage": "2.2.0",
-    "@react-native/metro-config": "0.88.1",
+    "@react-native/metro-config": "0.89.1",
     "@stardazed/streams-text-encoding": "^1.0.2",
     "@tanstack/react-query": "catalog:",
     "@testing-library/react": "^16.3.3",
@@ -60,7 +60,7 @@
     "zod-validation-error": "^3.4.0"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.119.0",
+    "@supabase/supabase-js": "^2.120.1",
     "expo-clipboard": "~57.0.1"
   }
 }
